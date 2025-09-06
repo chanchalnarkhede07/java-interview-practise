@@ -76,7 +76,7 @@ public class Main {
 
                     department.setAverageSalary(averageSalary);
 
-                    //4). List of distinct projects in department
+                    //5). List of distinct projects in department
                     List<String> distinctProjectList = entry.getValue().stream()
                             .flatMap(emp -> emp.getProjectList().stream())
                             .distinct()
